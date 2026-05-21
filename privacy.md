@@ -32,7 +32,7 @@ WagerBrah is operated by Turntsol, based in California, United States. You can r
 ### 2.2 Information collected automatically
 
 - **Device identifiers:** a session token tied to your account, stored locally on your device so you stay signed in. We do not collect device advertising IDs, device fingerprints, or persistent tracking identifiers.
-- **Crash diagnostics:** if the App crashes, anonymized crash information may be sent to help us fix bugs. This does not include your name, contacts, or session content. (Crash reporting may not be enabled in the current version.)
+- **Crash diagnostics:** if the App crashes, anonymized crash information may be sent to help us fix bugs. This does not include your name, contacts, or session content.
 
 ### 2.3 What we do NOT collect
 
