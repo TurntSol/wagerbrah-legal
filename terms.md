@@ -5,7 +5,7 @@ title: Terms of Service
 # Terms of Service
 
 **Effective date:** May 21, 2026
-**Last updated:** May 21, 2026
+**Last updated:** August 17, 2026
 
 These Terms of Service ("Terms") govern your use of the WagerBrah mobile application (the "App"), operated by Turntsol ("we", "us", or "WagerBrah"). By creating an account or using the App, you agree to these Terms.
 
@@ -86,6 +86,23 @@ We may suspend or terminate accounts that violate these rules at our sole discre
 You retain ownership of the content you create in the App (group names, guest names you assign, session notes, etc.). By using the App, you grant us a non-exclusive, worldwide, royalty-free license to host, store, transmit, and display that content for the sole purpose of operating the App for you and the other group members you've shared it with.
 
 You confirm that any content you provide does not infringe anyone else's rights and that you have permission to use the names you enter for other people.
+
+## 6A. Pro subscription, credits, and ads
+
+### 6A.1 Free tier and ads
+The core of the App is free. Free-tier users may be shown advertisements served by Google AdMob, including optional "rewarded" ads you can choose to watch to earn a temporary credit that unlocks a Pro feature for a limited number of rounds. Credits have no cash value, cannot be transferred or refunded, and may be capped per day. We may change which features are free, credit-unlockable, or Pro-only at any time.
+
+### 6A.2 WagerBrah Pro
+"Pro" is an optional auto-renewing subscription (monthly or annual) sold through the Apple App Store or Google Play. Pricing, any free-trial period, and the exact feature set are shown in the App at the time of purchase and may vary by region.
+
+- **Billing and renewal:** payment is charged to your App Store or Google Play account on purchase and again at the start of each renewal period unless you cancel at least 24 hours before the current period ends. Any unused portion of a free trial is forfeited when you purchase.
+- **Cancelling:** manage or cancel in your Apple ID or Google Play subscription settings. Cancelling stops future renewals; you keep Pro until the end of the period already paid for. Deleting the App or your account does **not** cancel a subscription — you must cancel it in the store.
+- **Refunds:** purchases are processed by Apple or Google, and refunds are governed by their policies. We cannot issue refunds directly. Where the law of your country gives you a statutory right of withdrawal, that right is not affected.
+- **Restoring:** Pro is tied to your store account. Use "Restore purchases" in the App to re-activate it on a new device signed into the same store account.
+- **Changes:** we may change Pro's price or features for future periods; the store will notify you of price changes as required, and you can cancel before they take effect.
+
+### 6A.3 No real-money stakes
+Pro, credits, and ads never involve real-money wagering. Pro is a software licence to additional record-keeping features; see Section 4.
 
 ---
 
